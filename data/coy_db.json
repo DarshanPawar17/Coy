@@ -1,0 +1,595 @@
+{
+  "profiles": [
+    {
+      "id": "coy_user_01",
+      "name": "Maya",
+      "age": 21,
+      "photo": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=1000&q=80",
+      "bio": "Architecture student obsessed with brutalism, oat cortados, and 35mm film.",
+      "college": "Columbia University",
+      "city": "New York, NY",
+      "major": "Architecture",
+      "interests": [
+        "Film Photography",
+        "Brutalism",
+        "Specialty Coffee",
+        "Indie Cinema"
+      ],
+      "distance": "1 mile away",
+      "hasLikedUser": false
+    },
+    {
+      "id": "coy_user_02",
+      "name": "Julian",
+      "age": 22,
+      "photo": "https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?auto=format&fit=crop&w=1000&q=80",
+      "bio": "Playing guitar poorly in a basement indie rock band. Let’s trade album recommendations.",
+      "college": "NYU Stern",
+      "city": "New York, NY",
+      "major": "Music Tech & Business",
+      "interests": [
+        "Vinyl Records",
+        "Fender Strat",
+        "Pho",
+        "Concerts"
+      ],
+      "distance": "2 miles away",
+      "hasLikedUser": true
+    },
+    {
+      "id": "coy_user_03",
+      "name": "Elena",
+      "age": 20,
+      "photo": "https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=1000&q=80",
+      "bio": "Neuroscience major by day, sourdough experimenter by weekend. Low-maintenance conversation only.",
+      "college": "Stanford University",
+      "city": "Palo Alto, CA",
+      "major": "Neuroscience",
+      "interests": [
+        "Baking",
+        "Podcasts",
+        "Bouldering",
+        "Thrifting"
+      ],
+      "distance": "On Campus",
+      "hasLikedUser": true
+    },
+    {
+      "id": "coy_user_04",
+      "name": "Noah",
+      "age": 23,
+      "photo": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=1000&q=80",
+      "bio": "Software engineer who promises not to explain crypto. Running my second marathon this fall.",
+      "college": "UC Berkeley",
+      "city": "Berkeley, CA",
+      "major": "Computer Science",
+      "interests": [
+        "Marathon Training",
+        "Analog Synths",
+        "Matcha",
+        "Sci-Fi"
+      ],
+      "distance": "3 miles away",
+      "hasLikedUser": false
+    },
+    {
+      "id": "coy_user_05",
+      "name": "Aria",
+      "age": 21,
+      "photo": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=1000&q=80",
+      "bio": "English literature & creative writing. I have strong opinions on Oxford commas and Sally Rooney.",
+      "college": "Brown University",
+      "city": "Providence, RI",
+      "major": "Comparative Literature",
+      "interests": [
+        "Poetry",
+        "Used Bookshops",
+        "Black Tea",
+        "Museums"
+      ],
+      "distance": "4 miles away",
+      "hasLikedUser": false
+    },
+    {
+      "id": "coy_user_06",
+      "name": "Lucas",
+      "age": 22,
+      "photo": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=1000&q=80",
+      "bio": "Industrial design student. Most of my salary goes to typography books and ceramic mugs.",
+      "college": "RISD",
+      "city": "Providence, RI",
+      "major": "Industrial Design",
+      "interests": [
+        "Ceramics",
+        "Dieter Rams",
+        "Espresso",
+        "Cycling"
+      ],
+      "distance": "On Campus",
+      "hasLikedUser": true
+    },
+    {
+      "id": "coy_user_07",
+      "name": "Chloe",
+      "age": 21,
+      "photo": "https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=1000&q=80",
+      "bio": "Environmental science researcher. Will show you pictures of my rescue greyhound within 5 minutes.",
+      "college": "UT Austin",
+      "city": "Austin, TX",
+      "major": "Environmental Science",
+      "interests": [
+        "Trail Running",
+        "Greyhounds",
+        "Live Music",
+        "Tacos"
+      ],
+      "distance": "2 miles away",
+      "hasLikedUser": false
+    },
+    {
+      "id": "coy_user_08",
+      "name": "Samir",
+      "age": 22,
+      "photo": "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=1000&q=80",
+      "bio": "Film major. Ranked 800+ films on Letterboxd so you never have to ask \"what should we watch\".",
+      "college": "USC Cinematic Arts",
+      "city": "Los Angeles, CA",
+      "major": "Film Production",
+      "interests": [
+        "Letterboxd",
+        "A24",
+        "35mm Film",
+        "Midnight Screenings"
+      ],
+      "distance": "5 miles away",
+      "hasLikedUser": false
+    },
+    {
+      "id": "coy_user_09",
+      "name": "Sophie",
+      "age": 20,
+      "photo": "https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=1000&q=80",
+      "bio": "Philosophy student who overthinks menu items at diners. Tell me your most controversial take.",
+      "college": "University of Chicago",
+      "city": "Chicago, IL",
+      "major": "Philosophy",
+      "interests": [
+        "Debates",
+        "Late Night Diners",
+        "Trivia",
+        "Jazz"
+      ],
+      "distance": "1 mile away",
+      "hasLikedUser": false
+    },
+    {
+      "id": "coy_user_10",
+      "name": "Leo",
+      "age": 23,
+      "photo": "https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=1000&q=80",
+      "bio": "Biomedical engineering student. Half runner, half caffeinated liquid.",
+      "college": "Johns Hopkins",
+      "city": "Baltimore, MD",
+      "major": "Biomedical Engineering",
+      "interests": [
+        "Rock Climbing",
+        "Science Labs",
+        "Cold Brew",
+        "Board Games"
+      ],
+      "distance": "3 miles away",
+      "hasLikedUser": true
+    },
+    {
+      "id": "coy_user_11",
+      "name": "Zoe",
+      "age": 21,
+      "photo": "https://images.unsplash.com/photo-1517365830460-955ce3ccd263?auto=format&fit=crop&w=1000&q=80",
+      "bio": "Visual arts major painting overly dramatic oil landscapes. Tea over coffee any day.",
+      "college": "Pratt Institute",
+      "city": "Brooklyn, NY",
+      "major": "Fine Arts",
+      "interests": [
+        "Oil Painting",
+        "Green Tea",
+        "Art Galleries",
+        "Flea Markets"
+      ],
+      "distance": "2 miles away",
+      "hasLikedUser": false
+    },
+    {
+      "id": "coy_user_12",
+      "name": "Liam",
+      "age": 22,
+      "photo": "https://images.unsplash.com/photo-1492562080023-ab3db95bfbce?auto=format&fit=crop&w=1000&q=80",
+      "bio": "Mechanical engineer building electric race cars for college Formula SAE.",
+      "college": "University of Michigan",
+      "city": "Ann Arbor, MI",
+      "major": "Mechanical Engineering",
+      "interests": [
+        "Formula 1",
+        "Welding",
+        "Camping",
+        "Burgers"
+      ],
+      "distance": "4 miles away",
+      "hasLikedUser": false
+    },
+    {
+      "id": "coy_user_13",
+      "name": "Isla",
+      "age": 20,
+      "photo": "https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?auto=format&fit=crop&w=1000&q=80",
+      "bio": "History & political science. Looking for someone to wander antiquarian bookstores with.",
+      "college": "Georgetown University",
+      "city": "Washington, DC",
+      "major": "International Relations",
+      "interests": [
+        "Diplomacy",
+        "Antique Maps",
+        "Espresso",
+        "Museum Tours"
+      ],
+      "distance": "On Campus",
+      "hasLikedUser": true
+    },
+    {
+      "id": "coy_user_14",
+      "name": "Kian",
+      "age": 23,
+      "photo": "https://images.unsplash.com/photo-1501196354995-cbb51c65aaea?auto=format&fit=crop&w=1000&q=80",
+      "bio": "DJing house sets at friend gatherings and studying economics on Mondays.",
+      "college": "UCLA",
+      "city": "Los Angeles, CA",
+      "major": "Economics",
+      "interests": [
+        "House Music",
+        "Vinyl",
+        "Surfing",
+        "Sunset Drives"
+      ],
+      "distance": "6 miles away",
+      "hasLikedUser": false
+    },
+    {
+      "id": "coy_user_15",
+      "name": "Mira",
+      "age": 21,
+      "photo": "https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?auto=format&fit=crop&w=1000&q=80",
+      "bio": "Cognitive science researcher. Can predict which song you’ll skip on your playlist.",
+      "college": "UC San Diego",
+      "city": "La Jolla, CA",
+      "major": "Cognitive Science",
+      "interests": [
+        "Bouldering",
+        "Audiobooks",
+        "Sunset Cliffs",
+        "Matcha"
+      ],
+      "distance": "1 mile away",
+      "hasLikedUser": true
+    },
+    {
+      "id": "coy_user_16",
+      "name": "Theo",
+      "age": 22,
+      "photo": "https://images.unsplash.com/photo-1463453091185-61582044d556?auto=format&fit=crop&w=1000&q=80",
+      "bio": "Culinary enthusiast & chemistry major. Learning the Maillard reaction the tasty way.",
+      "college": "Cornell University",
+      "city": "Ithaca, NY",
+      "major": "Food Science & Chem",
+      "interests": [
+        "Cooking",
+        "Fermentation",
+        "Hiking Gorges",
+        "Jazz"
+      ],
+      "distance": "2 miles away",
+      "hasLikedUser": false
+    },
+    {
+      "id": "coy_user_17",
+      "name": "Camila",
+      "age": 22,
+      "photo": "https://images.unsplash.com/photo-1488426862026-3ee34a7d66df?auto=format&fit=crop&w=1000&q=80",
+      "bio": "Public policy senior. Big fan of weekend farmers markets, indie games, and rainy afternoons.",
+      "college": "Northwestern University",
+      "city": "Evanston, IL",
+      "major": "Public Policy",
+      "interests": [
+        "Farmers Markets",
+        "Indie Games",
+        "Baking",
+        "Lake Michigan"
+      ],
+      "distance": "3 miles away",
+      "hasLikedUser": false
+    },
+    {
+      "id": "coy_user_18",
+      "name": "Ethan",
+      "age": 21,
+      "photo": "https://images.unsplash.com/photo-1499996860823-5214fcc65f8f?auto=format&fit=crop&w=1000&q=80",
+      "bio": "Urban planning nerd. I will point out walkable transit nodes whether you asked or not.",
+      "college": "University of Washington",
+      "city": "Seattle, WA",
+      "major": "Urban Planning",
+      "interests": [
+        "Trains & Transit",
+        "City Walks",
+        "Coffee Shops",
+        "Biking"
+      ],
+      "distance": "4 miles away",
+      "hasLikedUser": true
+    },
+    {
+      "id": "coy_user_19",
+      "name": "Nora",
+      "age": 20,
+      "photo": "https://images.unsplash.com/photo-1546961329-78bef0414d7c?auto=format&fit=crop&w=1000&q=80",
+      "bio": "Mathematics & statistics. I love solving puzzles, playing chess, and baking berry tarts.",
+      "college": "MIT",
+      "city": "Cambridge, MA",
+      "major": "Applied Mathematics",
+      "interests": [
+        "Chess",
+        "Baking",
+        "Escape Rooms",
+        "Knitwear"
+      ],
+      "distance": "1 mile away",
+      "hasLikedUser": false
+    },
+    {
+      "id": "coy_user_20",
+      "name": "Devon",
+      "age": 23,
+      "photo": "https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?auto=format&fit=crop&w=1000&q=80",
+      "bio": "Graphic designer & printmaker. Currently trying to learn Risograph printing without making a mess.",
+      "college": "Parsons School of Design",
+      "city": "New York, NY",
+      "major": "Communication Design",
+      "interests": [
+        "Printmaking",
+        "Risograph",
+        "Zines",
+        "Ramen"
+      ],
+      "distance": "2 miles away",
+      "hasLikedUser": false
+    },
+    {
+      "id": "coy_user_21",
+      "name": "Ananya",
+      "age": 21,
+      "photo": "https://images.unsplash.com/photo-1534751516642-a171edd2521d?auto=format&fit=crop&w=1000&q=80",
+      "bio": "Pre-law student. Champion debater who will happily concede which pizza topping is superior.",
+      "college": "Duke University",
+      "city": "Durham, NC",
+      "major": "Political Science",
+      "interests": [
+        "Mock Trial",
+        "Craft Cider",
+        "Thrift Shopping",
+        "Sufjan Stevens"
+      ],
+      "distance": "3 miles away",
+      "hasLikedUser": true
+    },
+    {
+      "id": "coy_user_22",
+      "name": "Felix",
+      "age": 22,
+      "photo": "https://images.unsplash.com/photo-1492446845049-9c50ce313d00?auto=format&fit=crop&w=1000&q=80",
+      "bio": "Astrophysics student spending nights at the observatory and days drinking iced americano.",
+      "college": "Caltech",
+      "city": "Pasadena, CA",
+      "major": "Astrophysics",
+      "interests": [
+        "Stargazing",
+        "Telescopes",
+        "Board Games",
+        "Cold Brew"
+      ],
+      "distance": "On Campus",
+      "hasLikedUser": false
+    },
+    {
+      "id": "coy_user_23",
+      "name": "Talia",
+      "age": 22,
+      "photo": "https://images.unsplash.com/photo-1520813792240-56fc4a3765a7?auto=format&fit=crop&w=1000&q=80",
+      "bio": "Journalism senior writing about underground music venues and local subcultures.",
+      "college": "Boston University",
+      "city": "Boston, MA",
+      "major": "Journalism",
+      "interests": [
+        "Music Festivals",
+        "Interviewing",
+        "Film Cameras",
+        "Bagels"
+      ],
+      "distance": "2 miles away",
+      "hasLikedUser": false
+    },
+    {
+      "id": "coy_user_24",
+      "name": "Mateo",
+      "age": 23,
+      "photo": "https://images.unsplash.com/photo-1504257432389-52343af06ae3?auto=format&fit=crop&w=1000&q=80",
+      "bio": "Marine biology student. Always down for early morning beach runs and tide pooling.",
+      "college": "UC Santa Barbara",
+      "city": "Santa Barbara, CA",
+      "major": "Marine Biology",
+      "interests": [
+        "Scuba Diving",
+        "Surfing",
+        "Ocean Conservation",
+        "Tacos"
+      ],
+      "distance": "5 miles away",
+      "hasLikedUser": false
+    },
+    {
+      "id": "coy_user_25",
+      "name": "Grace",
+      "age": 20,
+      "photo": "https://images.unsplash.com/photo-1524502397800-2eeaad7c3fe5?auto=format&fit=crop&w=1000&q=80",
+      "bio": "Dance & sociology major. Let’s find the best pastry bakery in town.",
+      "college": "Yale University",
+      "city": "New Haven, CT",
+      "major": "Sociology & Modern Dance",
+      "interests": [
+        "Contemporary Dance",
+        "Pastries",
+        "Stationery",
+        "Museums"
+      ],
+      "distance": "3 miles away",
+      "hasLikedUser": true
+    },
+    {
+      "id": "coy_user_26",
+      "name": "Jaden",
+      "age": 21,
+      "photo": "https://images.unsplash.com/photo-1522075469751-3a6694fb2f61?auto=format&fit=crop&w=1000&q=80",
+      "bio": "Game design & interactive media. Building cozy pixel-art puzzle games in Godot.",
+      "college": "Carnegie Mellon",
+      "city": "Pittsburgh, PA",
+      "major": "Game Design",
+      "interests": [
+        "Pixel Art",
+        "Game Jams",
+        "Synthesizers",
+        "Boba"
+      ],
+      "distance": "On Campus",
+      "hasLikedUser": false
+    },
+    {
+      "id": "coy_user_27",
+      "name": "Hannah",
+      "age": 21,
+      "photo": "https://images.unsplash.com/photo-1514315384763-ba401779410f?auto=format&fit=crop&w=1000&q=80",
+      "bio": "Linguistics nerd who speaks 3 languages and gets overly excited about etymology.",
+      "college": "McGill University",
+      "city": "Montreal, QC",
+      "major": "Linguistics",
+      "interests": [
+        "Language Exchange",
+        "Croissants",
+        "Postcards",
+        "Indie Pop"
+      ],
+      "distance": "4 miles away",
+      "hasLikedUser": false
+    },
+    {
+      "id": "coy_user_28",
+      "name": "Marcus",
+      "age": 22,
+      "photo": "https://images.unsplash.com/photo-1513956589380-bad6acb9b9d4?auto=format&fit=crop&w=1000&q=80",
+      "bio": "Economics & statistics. Huge basketball fan, amateur home chef, and vinyl collector.",
+      "college": "Vanderbilt University",
+      "city": "Nashville, TN",
+      "major": "Economics",
+      "interests": [
+        "Pickup Basketball",
+        "Smash Burgers",
+        "Vinyl Records",
+        "Country Roads"
+      ],
+      "distance": "2 miles away",
+      "hasLikedUser": true
+    },
+    {
+      "id": "coy_user_29",
+      "name": "Sienna",
+      "age": 20,
+      "photo": "https://images.unsplash.com/photo-1502823403499-6ccfcf4fb453?auto=format&fit=crop&w=1000&q=80",
+      "bio": "Psychology student analyzing friendship dynamics. Plant mom to 14 houseplants.",
+      "college": "Emory University",
+      "city": "Atlanta, GA",
+      "major": "Psychology",
+      "interests": [
+        "Houseplants",
+        "Thrifting",
+        "Matcha Lattes",
+        "Yoga"
+      ],
+      "distance": "1 mile away",
+      "hasLikedUser": false
+    },
+    {
+      "id": "coy_user_30",
+      "name": "Adrian",
+      "age": 23,
+      "photo": "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=1000&q=80",
+      "bio": "Robotics engineer. Building autonomous drone mapping tools. Let’s grab tacos.",
+      "college": "Georgia Tech",
+      "city": "Atlanta, GA",
+      "major": "Robotics Engineering",
+      "interests": [
+        "Robotics",
+        "Tacos",
+        "3D Printing",
+        "Rock Climbing"
+      ],
+      "distance": "3 miles away",
+      "hasLikedUser": false
+    },
+    {
+      "id": "coy_user_31",
+      "name": "Phoebe",
+      "age": 21,
+      "photo": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=1000&q=80",
+      "bio": "Art history major curating campus exhibitions. Fond of thrifted leather jackets and matcha.",
+      "college": "Wellesley College",
+      "city": "Wellesley, MA",
+      "major": "Art History",
+      "interests": [
+        "Museums",
+        "Curation",
+        "Thrift Finds",
+        "Matcha"
+      ],
+      "distance": "4 miles away",
+      "hasLikedUser": true
+    },
+    {
+      "id": "coy_user_32",
+      "name": "Miles",
+      "age": 22,
+      "photo": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=1000&q=80",
+      "bio": "Civil engineering senior. Enthusiastic about bridges, landscape photography, and spicy ramen.",
+      "college": "Purdue University",
+      "city": "West Lafayette, IN",
+      "major": "Civil Engineering",
+      "interests": [
+        "Bridge Engineering",
+        "Landscape Photo",
+        "Ramen",
+        "Hiking"
+      ],
+      "distance": "2 miles away",
+      "hasLikedUser": false
+    }
+  ],
+  "swipes": {
+    "coy_user_01": {
+      "profileId": "coy_user_01",
+      "action": "like",
+      "timestamp": 1795792254427,
+      "isMatch": false
+    },
+    "coy_user_02": {
+      "profileId": "coy_user_02",
+      "action": "pass",
+      "timestamp": 1795792256016,
+      "isMatch": false
+    }
+  },
+  "matches": []
+}
